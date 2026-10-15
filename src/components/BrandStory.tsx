@@ -1,0 +1,3 @@
+export function BrandStory() {
+  return <section className="story-section" id="story"><div className="story-image"><img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1200&q=85" alt="Sneaker detail in warm natural light" loading="lazy" /></div><div className="story-copy"><p className="eyebrow">OUR POINT OF VIEW</p><h2>Built for<br /><em>every day.</em></h2><p>We believe the things you reach for most should be the things you love most. SOLE is a considered collection of essential footwear, made for the rhythm of real life.</p><a className="text-link" href="#newsletter">Read our story <span>↗</span></a></div></section>
+}

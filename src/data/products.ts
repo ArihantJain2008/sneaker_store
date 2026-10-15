@@ -1,0 +1,58 @@
+import type { Product } from '../types'
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: 'Apex Runner',
+    category: 'Running',
+    price: 12999,
+    color: 'Cloud / Volt',
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85',
+    alt: 'Bright red and white running sneaker',
+  },
+  {
+    id: 2,
+    name: 'Mono 01',
+    category: 'Lifestyle',
+    price: 10999,
+    color: 'Natural / Bone',
+    image: 'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85',
+    alt: 'Minimal white lifestyle sneaker',
+  },
+  {
+    id: 3,
+    name: 'Court High',
+    category: 'Basketball',
+    price: 14999,
+    color: 'Black / Chalk',
+    image: 'https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85',
+    alt: 'Black and white high top basketball sneaker',
+  },
+  {
+    id: 4,
+    name: 'Form 02',
+    category: 'Lifestyle',
+    price: 11999,
+    color: 'Stone / Gum',
+    image: 'https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=85',
+    alt: 'Neutral low top sneaker',
+  },
+  {
+    id: 5,
+    name: 'Pace Knit',
+    category: 'Running',
+    price: 13499,
+    color: 'Ink / Moss',
+    image: 'https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=900&q=85',
+    alt: 'Dark knit running sneaker',
+  },
+  {
+    id: 6,
+    name: 'Studio 90',
+    category: 'Lifestyle',
+    price: 9999,
+    color: 'White / Silver',
+    image: 'https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=85',
+    alt: 'White lifestyle sneaker on a neutral background',
+  },
+]
